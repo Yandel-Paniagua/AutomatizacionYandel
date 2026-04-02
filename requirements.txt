@@ -1,0 +1,10 @@
+selenium==4.31.0
+pytest==8.3.5
+pytest-html==4.1.1
+
+
+
+
+# python -m pytest
+# python -m pytest --no-headless
+# python -m pytest --browser edge
